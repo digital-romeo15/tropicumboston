@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About - Tropicum Pet Store</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background: url('browndog.jpg') no-repeat center center/cover;
+      color: #fff;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 1rem 2rem;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #ffd700;
+    }
+
+    ul.nav-links {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+      margin: 0;
+      padding: 0;
+    }
+
+    ul.nav-links li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    ul.nav-links li a:hover {
+      color: #ffd700;
+    }
+
+    .about-section {
+      padding: 6rem 2rem;
+      background-color: rgba(0, 0, 0, 0.5);
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+      border-radius: 10px;
+    }
+
+    .about-section h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      color: #ffd700;
+    }
+
+    .about-section p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+
+    .cta-button {
+      margin-top: 2rem;
+      padding: 0.8rem 2rem;
+      background-color: #ffd700;
+      border: none;
+      border-radius: 4px;
+      color: #000;
+      font-weight: bold;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.3s, transform 0.2s;
+    }
+
+    .cta-button:hover {
+      background-color: #e6c200;
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 768px) {
+      ul.nav-links {
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .about-section h2 {
+        font-size: 2rem;
+      }
+    }
+
+    .site-footer {
+     text-align: center;
+    padding: 1rem;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #fff;
+     font-size: 0.9rem;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    }
+
+    .cta-button {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  background-color: #ffd700;
+  border: none;
+  border-radius: 4px;
+  color: #000;
+  font-weight: bold;
+  font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.cta-button:hover {
+  background-color: #e6c200;
+  transform: scale(1.05);
+}
+
+</style>
+</head>
+<body>
+  <nav>
+    <div class="logo">Tropicum</div>
+    <ul class="nav-links">
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="PetProducts.html">PRODUCTS</a></li>
+      <li><a href="AboutUs.html">ABOUT US</a></li>
+      <li><a href="Contact.html">CONTACT US</a></li>
+    </ul>
+  </nav>
+
+  <section class="about-section">
+    <h2>Our Story</h2>
+    <p>
+      At Tropicum Pet Store, we believe every pet deserves a vibrant, loving environment. Inspired by lush tropics and joyful connections between humans and animals, we curate exotic companions and essentials that reflect this harmony.
+    </p>
+    <p>
+      Tropicum is a forward thinking pet store family business since 1974 dedicated to meeting pet owners needs helping you find your perfect companion and all the supplies
+      you need to keep them happy and healthy. From quality pet food and grooming essentials to toys and accessories, our store offers wide range of products for all types of pets.
+      Our knowledgeable staff is always ready to provide guidance and advice to make sure your pet gets the best experience. At Tropicum Pet Store, we're passionate about pets and 
+      dedicated to your pets well-being.
+    </p>
+
+    <p> Visit our store today to get all your pet deserves.</p>
+
+   <a href="PetProducts.html" class="cta-button">View Our Products</a>
+  </section>
+
+  <footer class="site-footer">
+  <p>&copy; 2025 Tropicum Pet Store. All rights reserved. Website built by Digital Escalations.</p>
+</footer>
+
+</body>
+</html>

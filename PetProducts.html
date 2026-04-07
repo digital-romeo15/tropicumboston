@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Products - Tropicum Pet Store</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      
+      color: #fff;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 1rem 2rem;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #ffd700;
+    }
+
+    ul.nav-links {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+      margin: 0;
+      padding: 0;
+    }
+
+    ul.nav-links li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    ul.nav-links li a:hover {
+      color: #ffd700;
+    }
+
+    .product-section {
+      padding: 4rem 2rem;
+      background-color: rgba(0, 0, 0, 0.5);
+      min-height: 100vh;
+    }
+
+    .category {
+      margin-bottom: 3rem;
+    }
+
+    .category h2 {
+      font-size: 2rem;
+      color: #ffd700;
+      border-bottom: 2px solid #ffd700;
+      padding-bottom: 0.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .product-list {
+      max-height: 250px;
+      overflow-y: auto;
+      background-color: rgba(255,255,255,0.05);
+      padding: 1rem;
+      border-radius: 8px;
+    }
+
+    .product-list ul {
+      list-style: none;
+      padding-left: 1rem;
+    }
+
+    .product-list li {
+      margin-bottom: 0.5rem;
+      padding-left: 0.5rem;
+      border-left: 3px solid #ffd700;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: rgba(0, 0, 0, 0.6);
+      color: #fff;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+      ul.nav-links {
+        flex-direction: column;
+        gap: 1rem;
+      }
+    }
+
+    .pricing-section {
+  max-width: 800px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background-color: rgba(0,0,0,0.5);
+  border-radius: 10px;
+  color: #fff;
+}
+
+.pricing-section h2 {
+  text-align: center;
+  color: #ffd700;
+  margin-bottom: 1.5rem;
+}
+
+.pricing-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #fff;
+  font-size: 1rem;
+}
+
+.pricing-table th,
+.pricing-table td {
+  border: 1px solid #ffd700;
+  padding: 1rem;
+  text-align: left;
+}
+
+.pricing-table th {
+  background-color: rgba(255, 215, 0, 0.2);
+  color: #ffd700;
+}
+
+.pricing-table tbody tr:hover {
+  background-color: rgba(255,255,255,0.05);
+}
+
+.pricing-table small {
+  font-size: 0.8rem;
+  color: #ccc;
+}
+
+.cta-button {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  background-color: #ffd700;
+  border: none;
+  border-radius: 4px;
+  color: #000;
+  font-weight: bold;
+  font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.cta-button:hover {
+  background-color: #e6c200;
+  transform: scale(1.05);
+}
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">Tropicum</div>
+    <ul class="nav-links">
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="AboutUs.html">ABOUT</a></li>
+      <li><a href="PetProducts.html">PRODUCTS</a></li>
+      <li><a href="Contact.html">CONTACT US</a></li>
+    </ul>
+  </nav>
+  
+  <section class="product-section">
+        <p>Visit Our Store in person to see more than what we display below.</p>
+    <div class="category">
+      <h2>🐠 Fishes</h2>
+      <div class="product-list">
+        <ul>
+          <li>Fish Flakes</li>
+          <li>Tetra Granules 30g</li>
+          <li>DARODO 57g</li>
+          <li>Tetramin Flakes 52</li>
+          <li>Koi Pellets 1kg </li>
+          <li>Grech Pumps 2500 </li>
+          <li>Sun Sun Filtered HJ 111B</li>
+          <li>Air Pumps 7500 </li>
+          <li>LED Lights Submersible </li>
+          <li>Graunch Cleaners </li>
+          <li>Aquadene Anti Chlorine 100ml </li>
+          <li>Dophin PSB 200ml </li>
+          <li>Algae CLear 200ml </li>
+          <li>Bogu Tanks </li>
+        </ul>
+        <h3 style="text-decoration: underline;">Tanks</h3>
+        <ul>
+          <li>Standard 3 canopy  </li>
+          <li>Standard 7 canopy</li>
+          <li>Standard 8 canopy </li>
+          <li>Assorted plastic plants</li>
+          <li>Air Stones</li>
+          <li>Magnet Cleaners</li>
+          <li>Fish Nets</li>
+          <li>Fish tank stands</li>
+          <li>Thermometers</li>
+          <li>2KG gravel</li>
+          <li>5kg Gravel</li>
+          <li>1KG Colourful Stones</li>
+          <li>Vacation Blocks</li>
+          <li>Airline Tubina</li>
+
+          <!-- add more as needed -->
+        </ul>
+      </div>
+    </div>
+
+    <div class="category">
+      <h2>🐶 Dogs</h2>
+      <div class="product-list">
+        <ul>
+          <li>Montego Karoo 8kg Vension&Lamb </li>
+          <li>Montego Karoo 15kg Vension & Lamb</li>
+          <li>Montego Adult 5kg</li>
+          <li>Montego Adult 10kg</li>
+          <li>Montego Adult 20kg</li>
+          <li>Motego Adult 25kg</li>
+          <li>Montego Puppy 2kg </li>
+          <li>Montego Puppy 5kg </li>
+          <li>Montego Puppy 10kg</li>
+          <li>Montego Puppy 25kg </li>
+          <li>Montego Senior 10kg </li>
+          <li>Montego Senior 25kg </li>
+          <li>Montego Classic 10kg </li>
+          <li>Lionels Choice 20kg</li>
+          <li>Dog Sauces Steak</li>
+          <li>Chewies 500g </li>
+          <li>Bravecto 4.5 - 10kg </li>
+          <li>Nextgard Spectra 15kg-30kg</li>
+          <li>Lionels Choice Dewormer Tablets </li>
+        </ul>
+        <h3 style="text-decoration: underline;">Dog Treats</h3>
+        <ul>
+          <li>Scapula Bone </li>
+          <li>Femur Bone</li>
+          <li>Plastic Dog Bowls</li>
+          <li>Manure Bags </li>
+          <li>Shampoo Tick and Flea 250ml</li>
+          <li>F10 wound spray </li>
+          <li>dog Leads</li>
+          <li>Dog Harness </li>
+          <li>Dog Collars </li>
+          <li>Choke Chains </li>
+          <li>More In store options, visit to discover more.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="category">
+      <h2>🐱 Cats</h2>
+      <div class="product-list">
+        <ul>
+          <li>Montego Classic 1kg</li>
+          <li>Montego Classic 3kg</li>
+          <li>Montego Classic 5kg</li>
+          <li>Montego Kitten 1kg</li>
+          <li>Montego Kitten 3kg</li>
+          <li>Cat litter trays from</li>
+          <li>Eco Pet Litter 15kg</li>
+          <li>Crystal Litter 3.6kg</li>
+          <li>Cat Plastic Bowls</li>
+          <li>Cat Nip 20g</li>
+          <li>Cat Scratch Poles - from</li>
+          <li>Cat litter 10kg</li>
+          <li>Hairball Remedy 65g</li>
+          <li>Urinary care 65g</li>
+          <li>Tick and Flea Powder</li>
+          <li>NexGaro Comb for Cats</li>
+          <li>Cat Carriers - from</li>
+          <li>More In store options, visit to discover more.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="category">
+      <h2>🕊️ Birds</h2>
+      <div class="product-list">
+        <ul>
+          <li>Animal Zone 1kg Plumage Enhancer</li>
+          <li>Animal Zone 1kg museli</li>
+          <li>AV Plus Maintenance 1kg</li>
+          <li>Budgie Seed 1kg</li>
+          <li>Parrot deluxe 1kg</li>
+          <li>Peanuts 1kg</li>
+          <li>Parrot Frooty Mix 850g</li>
+          <li>Poultry Grain 2kg</li>
+          <li>Chico 2kg</li>
+          <li>Iodine Blocks</li>
+          <li>Cocktail Seed Sticks</li>
+          <li>Budgie Mirror - from</li>
+          <li>Parrot Toys - from</li>
+          <li>Wild Bird Feeder</li>
+          <li>Bird Toys (e.g. Budgie) - See in store</li>
+          <li>Budgie Cages - from</li>
+          <li>Feeding Bowls</li>
+
+        </ul>
+      </div>
+    </div>
+
+    <div class="category">
+      <h2>Hamsters</h2>
+      <div class="product-list">
+        <ul>
+          <li></li>
+          <li>Hamster Frooty Mix 500g</li>
+          <li>Hamster Bathing Sand</li>
+          <li>Hamster Wheels Metal</li>
+          <li>Silent Hamster Wheels</li>
+          <li>Snuggle Stuff</li>
+          <li>Hamster Cages - from</li>
+          <li>Hamster Available - from</li>
+          <li>Hamster Water Bottles - from</li>
+        </ul>
+        <h3 style="text-decoration: underline;">Rabbits</h3>
+        <ul>
+          <li>5kg Rabbit food</li>
+          <li>2kg Rabbit food</li>
+          <li>Oat Hay 4kg</li>
+          <li>2kg Straw</li>
+          <li>2kg Tasty Hay</li>
+          <li>Water bottles - from</li>
+          <li>Timothy Ball</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="category">
+      <h2>Grooming Parlour</h2>
+      <div class="product-list">
+        <p>
+          Experienced groomer with over 45 years in the trade at the same doggie parlour. 
+          All breeds from the smallest to largest dogs to Cats as well.
+          Some cats may need sedatation to be administered by a vet before grooming. 
+          Monthly clients or every 6 weeks will get preferencial prices.  
+          Grooming times for dogs and cats are between times of 8:00-13:00 and can be collected later than 13:00 - 17:30.
+        </p> <br>
+
+         <h3>🐶 Dog Grooming Includes:</h3>
+         <ul>
+        <li>Wash</li>
+        <li>Dip</li>
+        <li>Blow dry and hair brushing (removing all knots and dead hair)</li>
+        <li>Nail trimming</li>
+        <li>Cutting hair with clipper and scissors</li>
+        </ul><br>
+
+         <h3>🐱 Cat Grooming Includes:</h3>
+         <ul>
+        <li>Brushing of hair (removal of dead hair and knots)</li>
+        <li>Washing of hair</li>
+        <li>Blow dry and final brush</li>
+        <li>Hair trim if requested</li>
+        <li>Nail trimming if requested</li>
+        </ul> <br>
+
+     <section class="pricing-section">
+    <h2>🧼 Grooming Prices</h2>
+    <table class="pricing-table">
+    <thead>
+      <tr>
+        <th>Sizes</th>
+        <th>Short Hair</th>
+        <th>Long Hair</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Small Breeds</td>
+        <td></td>
+        <td><br><small>depending on the condition of the hair</small></td>
+      </tr>
+      <tr>
+        <td>Medium Breeds</td>
+        <td></td>
+        <td><br><small>depending on the condition of the hair</small></td>
+      </tr>
+      <tr>
+        <td>Large Breeds</td>
+        <td></td>
+        <td><br><small>depending on the condition of the hair</small></td>
+      </tr>
+      <tr>
+        <td>Extra Large Breeds</td>
+        <td></td>
+        <td><br><small>depending on the condition of the hair</small></td>
+      </tr>
+      </tbody>
+      </table>
+      </section> <!--end of table section-->
+        </div>
+    </div>
+    <a href="Contact.html" class="cta-button">CONTACT US</a>
+</section>
+
+<footer>
+    <p>&copy; 2025 Tropicum Pet Store. All rights reserved. Website designed by Digital Escalations.</p>
+</footer>
+</body>
+</html>
