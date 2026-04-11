@@ -4,7 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>About - Tropicum Pet Store</title>
+
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
   <style>
     body {
       margin: 0;
@@ -64,9 +66,11 @@
     .about-section p {
       font-size: 1.1rem;
       line-height: 1.7;
+      margin-bottom: 1rem;
     }
 
     .cta-button {
+      display: inline-block;
       margin-top: 2rem;
       padding: 0.8rem 2rem;
       background-color: #ffd700;
@@ -75,6 +79,7 @@
       color: #000;
       font-weight: bold;
       font-size: 1rem;
+      text-decoration: none;
       cursor: pointer;
       transition: background-color 0.3s, transform 0.2s;
     }
@@ -82,6 +87,35 @@
     .cta-button:hover {
       background-color: #e6c200;
       transform: scale(1.05);
+    }
+
+    /* VIDEO STYLES */
+    .video-section {
+      margin-top: 3rem;
+    }
+
+    .video-container {
+      margin-top: 1.5rem;
+    }
+
+    .video-container video {
+      width: 100%;
+      max-width: 800px;
+      border-radius: 10px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .site-footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: rgba(0, 0, 0, 0.6);
+      color: #fff;
+      font-size: 0.9rem;
+      margin-top: 4rem;
     }
 
     @media (max-width: 768px) {
@@ -94,40 +128,11 @@
         font-size: 2rem;
       }
     }
-
-    .site-footer {
-     text-align: center;
-    padding: 1rem;
-    background-color: rgba(0, 0, 0, 0.6);
-    color: #fff;
-     font-size: 0.9rem;
-    position: relative;
-    bottom: 0;
-    width: 100%;
-    }
-
-    .cta-button {
-  display: inline-block;
-  padding: 0.8rem 2rem;
-  background-color: #ffd700;
-  border: none;
-  border-radius: 4px;
-  color: #000;
-  font-weight: bold;
-  font-size: 1rem;
-  text-decoration: none;
-  cursor: pointer;
-  transition: background-color 0.3s, transform 0.2s;
-}
-
-.cta-button:hover {
-  background-color: #e6c200;
-  transform: scale(1.05);
-}
-
-</style>
+  </style>
 </head>
+
 <body>
+
   <nav>
     <div class="logo">Tropicum</div>
     <ul class="nav-links">
@@ -140,24 +145,69 @@
 
   <section class="about-section">
     <h2>Our Story</h2>
+
     <p>
-      At Tropicum Pet Store, we believe every pet deserves a vibrant, loving environment. Inspired by lush tropics and joyful connections between humans and animals, we curate exotic companions and essentials that reflect this harmony.
+      At Tropicum Pet Store, we believe every pet deserves a vibrant, loving environment.
+      Inspired by lush tropics and joyful connections between humans and animals, we curate
+      exotic companions and essentials that reflect this harmony.
     </p>
+
     <p>
-      Tropicum is a forward thinking pet store family business since 1974 dedicated to meeting pet owners needs helping you find your perfect companion and all the supplies
-      you need to keep them happy and healthy. From quality pet food and grooming essentials to toys and accessories, our store offers wide range of products for all types of pets.
-      Our knowledgeable staff is always ready to provide guidance and advice to make sure your pet gets the best experience. At Tropicum Pet Store, we're passionate about pets and 
+      Tropicum is a forward thinking pet store family business since 1974 dedicated to meeting
+      pet owners needs helping you find your perfect companion and all the supplies you need
+      to keep them happy and healthy. From quality pet food and grooming essentials to toys
+      and accessories, our store offers a wide range of products for all types of pets.
+    </p>
+
+    <p>
+      Our knowledgeable staff is always ready to provide guidance and advice to make sure your
+      pet gets the best experience. At Tropicum Pet Store, we're passionate about pets and
       dedicated to your pets well-being.
     </p>
 
-    <p> Visit our store today to get all your pet deserves.</p>
+    <p>Visit our store today to get all your pet deserves.</p>
 
-   <a href="PetProducts.html" class="cta-button">View Our Products</a>
+    <!-- VIDEO SECTION -->
+    <div class="video-section">
+      <button id="playVideoBtn" class="cta-button">
+        ▶ Watch Our Story
+      </button>
+
+      <div id="videoContainer" class="video-container hidden">
+        <video id="aboutVideo" controls>
+          <source src="video/about-video.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+
+    <a href="PetProducts.html" class="cta-button">View Our Products</a>
   </section>
 
   <footer class="site-footer">
-  <p>&copy; 2025 Tropicum Pet Store. All rights reserved. Website built by Digital Escalations.</p>
-</footer>
+    <p>&copy; 2025 Tropicum Pet Store. All rights reserved. Website built by Digital Escalations.</p>
+  </footer>
+
+  <script>
+    const playButton = document.getElementById("playVideoBtn");
+    const videoContainer = document.getElementById("videoContainer");
+    const video = document.getElementById("aboutVideo");
+
+    playButton.addEventListener("click", () => {
+      videoContainer.classList.remove("hidden");
+      video.scrollIntoView({ behavior: "smooth" });
+      video.play();
+    });
+  </script>
 
 </body>
 </html>
+     
+
+   
+
+  
+  
+
+
+
